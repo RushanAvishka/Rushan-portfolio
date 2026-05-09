@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rushan Avishka | IT Specialist · Photographer · Entrepreneur</title>
+  <meta name="description" content="Rushan Avishka – Project Associate at Orfium Sri Lanka, IT Specialist, Photographer, Videographer & Aspiring Entrepreneur. Explore my portfolio of tech projects, photography and creative work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css?v=8" />
+</head>
+<body>
+
+  <!-- ─── Animated Background Particles ─── -->
+  <div id="particles-bg"></div>
+
+  <!-- ─── Custom Cursor ─── -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ─── Navigation ─── -->
+  <nav id="navbar">
+    <div class="nav-bar-inner">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a href="#home" class="nav-logo" id="nav-logo">
+          <span class="logo-ra">R<span class="logo-accent">.</span>A</span>
+          <span class="logo-dot"></span>
+        </a>
+
+        <!-- Center: Slide-underline Nav -->
+        <div class="nav-pill">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#work" class="nav-link" data-section="work">Work</a></li>
+            <li><a href="#creative" class="nav-link" data-section="creative">Creative</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Right: Theme Toggle + Hire Me -->
+        <div class="nav-cta">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <span class="icon-sun">☀️</span>
+            <span class="icon-moon">🌙</span>
+          </button>
+          <a href="#contact" class="nav-cta-btn">Hire Me 🚀</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── HERO SECTION ─── -->
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name" id="hero-name">
+        <span class="name-first">Rushan</span>&nbsp;<span class="accent-name">Avishka</span>
+      </h1>
+      <div class="hero-roles" id="hero-roles">
+        <span class="role-static">I am a </span>
+        <span class="role-dynamic" id="role-dynamic">IT Specialist</span>
+        <span class="role-cursor">|</span>
+      </div>
+      <p class="hero-desc" id="hero-desc">
+        Project Associate @ <span class="company-highlight">Orfium Sri Lanka</span> · 
+        Passionate about technology, travel photography, and building the future as an entrepreneur.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#work" class="btn btn-primary" id="btn-explore">
+          <span>Explore My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost" id="btn-contact">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-social" id="hero-social">
+        <a href="https://github.com/RushanAvishka" target="_blank" rel="noopener" class="social-icon" id="social-github" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rushan-avishka/" target="_blank" rel="noopener" class="social-icon" id="social-linkedin" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.facebook.com/RuuProductions/" target="_blank" rel="noopener" class="social-icon" id="social-facebook" title="Ruu Photography">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UCDSumMWMks3u-LlsM3F94TQ" target="_blank" rel="noopener" class="social-icon" id="social-youtube" title="Ruu Travel">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual" id="hero-visual">
+      <div class="profile-frame" id="profile-frame">
+        <div class="profile-glow"></div>
+        <div class="profile-ring ring-1"></div>
+        <div class="profile-ring ring-2"></div>
+        <img src="profile.png" alt="Rushan Avishka" class="profile-img" id="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Rushan+Avishka&size=400&background=6c63ff&color=fff&bold=true&font-size=0.4'" />
+        <div class="profile-badge-float camera-badge">
+          <i class="fas fa-camera"></i>
+        </div>
+        <div class="profile-badge-float code-badge">
+          <i class="fas fa-code"></i>
+        </div>
+        <div class="profile-badge-float travel-badge">
+          <i class="fas fa-plane"></i>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT SECTION ─── -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who Am I</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-intro">
+            Hi! I'm <strong>Rushan Avishka</strong>, a passionate IT professional and creative soul from Sri Lanka.
+            Currently working as a <span class="highlight">Project Associate at Orfium Sri Lanka</span>, I specialize
+            in building robust software solutions while nurturing my creative side through photography and videography.
+          </p>
+          <p class="about-body">
+            My journey spans across multiple disciplines — from writing clean code in Java and Python to capturing
+            breathtaking travel moments through my lens. I run <strong>Ruu Photography</strong> on Facebook and the
+            <strong>Ruu Travel</strong> YouTube channel, sharing stories from around the world.
+          </p>
+          <p class="about-body">
+            Beyond tech and creativity, I carry an <span class="highlight">entrepreneurial spirit</span> — always
+            looking for opportunities to innovate, create, and inspire. I believe that the intersection of
+            technology and creativity is where the future lives.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card" id="stat-tech">
+              <span class="stat-num" data-count="9">0</span>
+              <span class="stat-label">Tech Skills</span>
+            </div>
+            <div class="stat-card" id="stat-exp">
+              <span class="stat-num" data-count="3">0</span><span class="stat-num-plus">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card" id="stat-projects">
+              <span class="stat-num" data-count="20">0</span><span class="stat-num-plus">+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card" id="card-role">
+            <div class="card-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="card-content">
+              <h4>Current Role</h4>
+              <p>Project Associate</p>
+              <span class="card-sub">Orfium Sri Lanka</span>
+            </div>
+          </div>
+          <div class="info-card" id="card-photo">
+            <div class="card-icon"><i class="fas fa-camera-retro"></i></div>
+            <div class="card-content">
+              <h4>Photography</h4>
+              <p>Ruu Photography</p>
+              <span class="card-sub">Facebook · Hobby</span>
+            </div>
+          </div>
+          <div class="info-card" id="card-travel">
+            <div class="card-icon"><i class="fas fa-video"></i></div>
+            <div class="card-content">
+              <h4>Videography</h4>
+              <p>Ruu Travel</p>
+              <span class="card-sub">YouTube Channel</span>
+            </div>
+          </div>
+          <div class="info-card" id="card-entrepreneur">
+            <div class="card-icon"><i class="fas fa-rocket"></i></div>
+            <div class="card-content">
+              <h4>Entrepreneur</h4>
+              <p>In Progress</p>
+              <span class="card-sub">Building the future</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS SECTION ─── -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-item" id="skill-java" data-skill="Java" data-level="85">
+          <div class="skill-icon-wrap" style="--skill-color: #f89820;">
+            <i class="fab fa-java"></i>
+          </div>
+          <span class="skill-name">Java</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-python" data-skill="Python" data-level="80">
+          <div class="skill-icon-wrap" style="--skill-color: #3776ab;">
+            <i class="fab fa-python"></i>
+          </div>
+          <span class="skill-name">Python</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="80"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-js" data-skill="JavaScript" data-level="82">
+          <div class="skill-icon-wrap" style="--skill-color: #f7df1e;">
+            <i class="fab fa-js-square"></i>
+          </div>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="82"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-html" data-skill="HTML" data-level="90">
+          <div class="skill-icon-wrap" style="--skill-color: #e34f26;">
+            <i class="fab fa-html5"></i>
+          </div>
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-css" data-skill="CSS" data-level="85">
+          <div class="skill-icon-wrap" style="--skill-color: #264de4;">
+            <i class="fab fa-css3-alt"></i>
+          </div>
+          <span class="skill-name">CSS</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-sql" data-skill="SQL" data-level="78">
+          <div class="skill-icon-wrap" style="--skill-color: #f29111;">
+            <i class="fas fa-database"></i>
+          </div>
+          <span class="skill-name">SQL</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="78"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-mongodb" data-skill="MongoDB" data-level="75">
+          <div class="skill-icon-wrap" style="--skill-color: #47a248;">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <span class="skill-name">MongoDB</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="75"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-xml" data-skill="XML" data-level="72">
+          <div class="skill-icon-wrap" style="--skill-color: #ff6b35;">
+            <i class="fas fa-code"></i>
+          </div>
+          <span class="skill-name">XML</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="72"></div>
+          </div>
+        </div>
+        <div class="skill-item" id="skill-git" data-skill="Git/GitHub" data-level="80">
+          <div class="skill-icon-wrap" style="--skill-color: #f05032;">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <span class="skill-name">Git / GitHub</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="80"></div>
+          </div>
+        </div>
+      </div>
+      <!-- Tech Tags Cloud -->
+      <div class="tech-tags reveal">
+        <span class="tech-tag">☕ Java</span>
+        <span class="tech-tag">🐍 Python</span>
+        <span class="tech-tag">🌐 JavaScript</span>
+        <span class="tech-tag">🎨 CSS</span>
+        <span class="tech-tag">🏗️ HTML</span>
+        <span class="tech-tag">🗄️ SQL</span>
+        <span class="tech-tag">🍃 MongoDB</span>
+        <span class="tech-tag">📄 XML</span>
+        <span class="tech-tag">🔗 GitHub</span>
+        <span class="tech-tag">📸 Photography</span>
+        <span class="tech-tag">🎬 Video Editing</span>
+        <span class="tech-tag">✈️ Travel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WORK / PROJECTS SECTION ─── -->
+  <section id="work" class="section work-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Experience &amp; Projects</span>
+        <h2 class="section-title">My <span class="gradient-text">Work</span></h2>
+      </div>
+      <div class="work-timeline reveal">
+        <div class="timeline-item" id="timeline-orfium">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <span class="timeline-tag current">Current</span>
+              <span class="timeline-date">2024 – Present</span>
+            </div>
+            <h3>Project Associate</h3>
+            <h4>Orfium Sri Lanka</h4>
+            <p>Working on innovative tech solutions and project management in a dynamic team environment. Contributing to software development, cross-team collaboration, and delivering high-quality project outcomes.</p>
+            <div class="timeline-tags">
+              <span>Project Management</span>
+              <span>Software Development</span>
+              <span>Team Collaboration</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" id="timeline-dev">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <span class="timeline-tag">Development</span>
+              <span class="timeline-date">Ongoing</span>
+            </div>
+            <h3>Full-Stack Development Projects</h3>
+            <h4>Personal &amp; Academic Projects</h4>
+            <p>Built various web applications and software systems using Java, Python, JavaScript, and database technologies (SQL & MongoDB). Maintaining an active GitHub profile with open-source contributions.</p>
+            <div class="timeline-tags">
+              <span>Java</span><span>Python</span><span>JavaScript</span><span>MongoDB</span><span>SQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" id="timeline-entrepreneur">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <span class="timeline-tag entrepreneur">Entrepreneurship</span>
+              <span class="timeline-date">Journey Started</span>
+            </div>
+            <h3>Entrepreneur Journey</h3>
+            <h4>Building Something Big</h4>
+            <p>Actively pursuing entrepreneurial opportunities, leveraging my technical expertise and creative skills to identify market gaps and develop innovative solutions that create real value.</p>
+            <div class="timeline-tags">
+              <span>Innovation</span><span>Business Development</span><span>Strategy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GitHub CTA -->
+      <div class="github-cta reveal" id="github-cta">
+        <div class="github-cta-content">
+          <i class="fab fa-github github-icon"></i>
+          <div>
+            <h3>See My Code</h3>
+            <p>Check out my repositories and open source contributions on GitHub</p>
+          </div>
+          <a href="https://github.com/RushanAvishka" target="_blank" rel="noopener" class="btn btn-primary" id="btn-github">
+            <i class="fab fa-github"></i> View GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CREATIVE SECTION ─── -->
+  <section id="creative" class="section creative-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Creative Side</span>
+        <h2 class="section-title">Beyond <span class="gradient-text">Code</span></h2>
+      </div>
+      <div class="creative-grid">
+        <!-- Photography Card -->
+        <div class="creative-card photography-card reveal" id="creative-photo">
+          <div class="creative-card-bg"></div>
+          <div class="creative-card-content">
+            <div class="creative-icon">
+              <i class="fas fa-camera-retro"></i>
+            </div>
+            <h3>Ruu Photography</h3>
+            <p>Capturing life's beautiful moments through the lens. From breathtaking landscapes to candid portraits, photography is my way of freezing time and telling stories without words.</p>
+            <div class="creative-meta">
+              <span><i class="fab fa-facebook"></i> Facebook Page</span>
+            </div>
+            <a href="https://www.facebook.com/RuuProductions/" target="_blank" rel="noopener" class="creative-btn" id="btn-facebook">
+              Visit Page <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- YouTube / Travel Card -->
+        <div class="creative-card youtube-card reveal" id="creative-youtube">
+          <div class="creative-card-bg"></div>
+          <div class="creative-card-content">
+            <div class="creative-icon">
+              <i class="fab fa-youtube"></i>
+            </div>
+            <h3>Ruu Travel</h3>
+            <p>Exploring the world one destination at a time and sharing those adventures through cinematic travel videos. Sri Lanka and beyond — every journey is a new story waiting to be told.</p>
+            <div class="creative-meta">
+              <span><i class="fab fa-youtube"></i> YouTube Channel</span>
+            </div>
+            <a href="https://www.youtube.com/channel/UCDSumMWMks3u-LlsM3F94TQ" target="_blank" rel="noopener" class="creative-btn" id="btn-youtube">
+              Watch Videos <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Video Editing Card -->
+        <div class="creative-card editing-card reveal" id="creative-editing">
+          <div class="creative-card-bg"></div>
+          <div class="creative-card-content">
+            <div class="creative-icon">
+              <i class="fas fa-film"></i>
+            </div>
+            <h3>Photo &amp; Video Editing</h3>
+            <p>Transforming raw footage and images into polished, cinematic content. Color grading, motion graphics, sound design — the post-production magic that brings creative visions to life.</p>
+            <div class="creative-meta">
+              <span><i class="fas fa-palette"></i> Post Production</span>
+            </div>
+            <a href="#contact" class="creative-btn" id="btn-editing">
+              Let's Collaborate <i class="fas fa-handshake"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT SECTION ─── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-desc">Have a project in mind or just want to chat? I'd love to hear from you!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card" id="contact-linkedin">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="contact-details">
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/rushan-avishka/" target="_blank" rel="noopener">rushan-avishka</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-github">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-details">
+              <h4>GitHub</h4>
+              <a href="https://github.com/RushanAvishka" target="_blank" rel="noopener">RushanAvishka</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-fb">
+            <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+            <div class="contact-details">
+              <h4>Ruu Photography</h4>
+              <a href="https://www.facebook.com/RuuProductions/" target="_blank" rel="noopener">RuuProductions</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-yt">
+            <div class="contact-icon"><i class="fab fa-youtube"></i></div>
+            <div class="contact-details">
+              <h4>Ruu Travel</h4>
+              <a href="https://www.youtube.com/channel/UCDSumMWMks3u-LlsM3F94TQ" target="_blank" rel="noopener">YouTube Channel</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal" id="contact-form-wrap">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group" id="form-name">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group" id="form-email">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group" id="form-subject">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Let's work together!" />
+            </div>
+            <div class="form-group" id="form-message">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or just say hi..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="btn-submit">
+              <span id="btn-submit-text">Send Message</span>
+              <i class="fas fa-paper-plane" id="btn-submit-icon"></i>
+            </button>
+          </form>
+          <div class="form-success" id="form-success" style="display:none;">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out! I'll get back to you soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="nav-logo" style="font-size:1.4rem"><span class="logo-r">R</span><span class="logo-accent">.</span><span class="logo-a">A</span></span>
+        <p>Rushan Avishka · IT Specialist · Photographer · Entrepreneur</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/RushanAvishka" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/rushan-avishka/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/RuuProductions/" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/channel/UCDSumMWMks3u-LlsM3F94TQ" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p class="footer-copy">© 2025 Rushan Avishka. Crafted with <span class="heart">❤️</span> &amp; lots of ☕</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
